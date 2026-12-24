@@ -50,6 +50,11 @@ const Footer = () => {
 
         <div className="footer-bottom">
           <p className="tracking-widest">&copy; {new Date().getFullYear()} DYTRON INFRASTRUCTURE PVT. LTD. ALL RIGHTS RESERVED.</p>
+          <p className="footer-legal tracking-widest">
+            <Link to="/privacy">PRIVACY POLICY</Link>
+            <span aria-hidden="true"> · </span>
+            <Link to="/terms">TERMS OF USE</Link>
+          </p>
         </div>
       </div>
     </footer>

@@ -94,3 +94,15 @@
   color: var(--text-muted);
   font-size: 0.75rem;
 }
+
+.footer-legal {
+  margin-top: var(--spacing-xs);
+}
+
+.footer-legal a {
+  color: var(--text-muted);
+}
+
+.footer-legal a:hover {
+  color: var(--accent-gold);
+}
